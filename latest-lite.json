@@ -1,0 +1,21 @@
+{
+  "signature_version": 1,
+  "version": "v1.0.3",
+  "channel": "lite",
+  "notes": "修复切换楼层后无敌自动关闭的问题。",
+  "notes_sha256": "c8584315e17d765e581b2c90f61b07446b4aaa58de72c8e7e372cddc5d24c342",
+  "published_at": "2026-12-07T09:20:52Z",
+  "changelog": {
+    "file": "CHANGELOG.md",
+    "sha256": "07fda661635a5f2e65ba2cedb2e211fc0d2cf3939e002af26147631df4d3e704",
+    "size": 443
+  },
+  "win32": {
+    "file": "IsaacDataminer-v1.0.3-win32-lite.zip",
+    "sha256": "72b0f1b49b190adef088bd285118b25915258a60eccf16d49e5a44f008ce73f4",
+    "size": 23284734
+  },
+  "signature_v2": "b+QfkP7kj7EQQvN+nhDoC7lxZDrYRg27JfydDYJtFgp/Oog7exop7nKVc+Sr67OtmQyzy77sz9X6GNecXbgU1j2EkaF5RrdLiVFMzYV/cDZXv+Smk3CoS3jYWv6EhA/x6hbuODiQ7DwRnATF2GjFJF8JxRCRDiExiMtCuy3u49oDSyXPybZD5ZwJNBT6Ga49m2Py53ooqtGiA/grpmFTB2rjhEwafxpofBv2W2JWMDprMNOrzMWVRIaLlZEiAQewhTa3WRCP3KKj2gJvGYhN24ex/1N9Xt6FT3GPR+A4AXDc5wkfMuYBHsh2LsF3h3Eou53BDG66rVDiPbQc9NilBg==",
+  "key_id": "update-rsa-2026",
+  "signature": "JdKp48IhlqumaudZz1gXF/0jc/tyBn2hbCAyVSMlq8ZV61cnKKDt8vw7pNCd/U2wOSVA2WxRq3TnEuLcKht9n1YOAHIF87TjUSGSem9P7OA6RD5fo5kvb3shudV/H4IxMC79ivSw5HGFy6S6yxvGoVUHz3FWbp8ZBkK6VSzEC2HEIjvCgUXtmOxai5Ra3Po773GEfWtGq0PafXS1paHuRn6BuJvTah1bK+J+HGXHymMwUMy7jpj3FR5Zwcpv6f5I2t0wNDUJ1tgPlhuWbECJh+249BdkjotJyNyefSZS4fxoM0Ot55aZX4VVcT6vUTNGRWdLhJhtYHvQxShicKm3nQ=="
+}

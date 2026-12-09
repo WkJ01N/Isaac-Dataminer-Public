@@ -1,21 +1,21 @@
 {
   "signature_version": 1,
-  "version": "v1.0.3",
+  "version": "v1.0.4",
   "channel": "standard",
-  "notes": "修复切换楼层后无敌自动关闭的问题。",
-  "notes_sha256": "c8584315e17d765e581b2c90f61b07446b4aaa58de72c8e7e372cddc5d24c342",
-  "published_at": "2026-12-07T09:20:56Z",
+  "notes": "修复暂停时生成底座、给予道具等本地操作被提前取消的问题。",
+  "notes_sha256": "dd70b0f666f469597c83184337b7080ba44e36f84fd30fe06f0ed7b0c92c279e",
+  "published_at": "2026-12-09T05:22:46Z",
   "changelog": {
     "file": "CHANGELOG.md",
-    "sha256": "07fda661635a5f2e65ba2cedb2e211fc0d2cf3939e002af26147631df4d3e704",
-    "size": 443
+    "sha256": "6687f63128608417d72b1e81c857b327b939d07804196db7c083893400122424",
+    "size": 521
   },
   "win32": {
-    "file": "IsaacDataminer-v1.0.3-win32-standard.zip",
-    "sha256": "9848e0627aaa8f7a0dc2cb5e4e812c723f5b628bb7ed666de75593951424740a",
-    "size": 23433829
+    "file": "IsaacDataminer-v1.0.4-win32-standard.zip",
+    "sha256": "a1a6f3ed447871c193b461bc6197b9b858377436fcd81570fb53eee005c77d42",
+    "size": 23434341
   },
-  "signature_v2": "jdqNLnwyiRhb0hQR2/+j0VqS+GSsJiM1XcbSu8J0qetUwuxOSqew3e+wG9Vx44+wHldq8o8180o2KWqNUHbJhAStZcwUU0lezXKIBgy3m4BQSQmLBfGYTgsTiNiKnfw2Dtx8QM5Qxk+HIs5taFaNI1QGKQIx0B0DxmpOmHMGCWAH5IN8jeDKWWXNGsRFxFyviFd0klJY46tc2AZ3ATsAIin2cyUmkEY/96PWWrOBoIgns7fNhFNO9vIvOY8/nCM1+wQf4vIlX7UIsOFOX+WJVu3HJ5FESDlBNh6Q1KJkTsWXerWhsjdHjgTrBH9SoFKwiwXxF+VkttvOjZXYBdipvQ==",
+  "signature_v2": "jgIBn1N4VbXc6dGQ1xQvl+9qk37pK3/MawbKrtnxF7ha9nF4gziDP2NZTdBh/81BSZ9/VmfepENjjNlmcb2R3H8pWuCr/xqkLEVxqKxUJSgEwUeDD/RAm9HJiuaI2U2T+1uXjSHDq05EtoRfKQWF2VXPrExQVAdCfykU/kY18KWv6pTjVhuNs3WUWHGq+Geg5heVWCgsO/LUUqK0NPFVoYruBqqKEy1+Xl/fZI39iDDnaW78B1g+v51ktCWrLSkqe8Bg1XZOyS6RD6jSqajRhAXdUK2HQUDiMXHR/MlBQ2NKoipWEHQSSoxxm7n7QMIlg7cfR/pMBXdQ3Y7fGKGvRA==",
   "key_id": "update-rsa-2026",
-  "signature": "l7kPa8wpo89aSVafCzEwrMKvp06P0oxWF4goEzu5qDFVhavQ/nSdXWVG9jCPIrgnGLypQUcW5iia02zb9RUjuvHmuzIHuj0aujavz8+yTCNKoUE3T5e1Tge0auOLz5QD7NPJ/67JcZDx+bsrL28u74w1FM44oz6k/oyKcEkPsw4DCi1DYMoFvUFPsup7tOmiggtyC2CRIHi+bukHiZlQbiKHgpf3wCSyPzVVRYH4hh54YZ2wdWaDwWGapVenLZUGq13j2yqwAeWtlNhnb2yatxpy/38pwhLqYPR2Vl0xNr+ClzU32wGiiDgRXvWiRd0PXAreY/9QX+qghfTIY0a++w=="
+  "signature": "UZLEgXfqrI4r5cGff5XWOR87tcnuQkwaDB1AUvYOXRbnUkhHFvJXxTWA4QGhEPuOtTU6dIVBBY65plw/RR4jEqITOTGiB0Ge/CyG/bmY1ihkJlJE0d7ju3TB+7D2gJ0ijqp5lyT4SGcw4lP1d1HKR3TSvoyXmdKFWf4cKXwKpvn9U0cHdPOMZx3zeelRScRK+RAqiTKTYgOgU8M0gjDduBJavwB7E1ZEpUokLNSBzTGLFvIOVQerKJWEJuQ6w2/sJWb6JePhsrtAUXSUt3/AZYpOB+FDmvCsjpgtBw61H3tAke9uxyuK5RJtZtG1RT0TrRJjQZ7areHa15ftGEwhtw=="
 }
